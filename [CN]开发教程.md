@@ -5,7 +5,7 @@
 public sealed class TestAlgorithm : ICustomAlgorithm
 ```
 ### 为你的插件设置为主要自定义算法
-这是一个EX事件，需要自行注册事件
+>这是一个EX事件，需要自行注册
 ```cs
 private static void OnStaticVerified(VerifiedEventArgs args)
 {
